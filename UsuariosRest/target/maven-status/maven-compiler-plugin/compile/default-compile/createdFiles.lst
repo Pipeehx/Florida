@@ -1,0 +1,5 @@
+com\usuarios\UsuariosRest\models\UsuarioModel.class
+com\usuarios\UsuariosRest\repositories\IUsuarioRepository.class
+com\usuarios\UsuariosRest\UsuariosRestApplication.class
+com\usuarios\UsuariosRest\services\UsuarioService.class
+com\usuarios\UsuariosRest\controllers\UsuarioController.class
